@@ -15,5 +15,8 @@ public class PrimitiveDataTypes{
 	    System.out.println(LargeDecimalNumber);
 	    System.out.println(LongInteger);
 	    System.out.println(check);
+		System.out.println(b);
+		System.out.println(s);
+	
 	}
 }

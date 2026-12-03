@@ -1,4 +1,4 @@
-public class ReverseNumber
+public class ReverseOfNumber
 {
     public static void main(String[]args)
     {
